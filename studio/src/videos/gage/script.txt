@@ -1,0 +1,7 @@
+[gancho] Uma barra de ferro atravessou a cabeça dele, e ele continuou falando.
+[explosao] Em 1848, nos Estados Unidos, Phineas Gage trabalhava na construção de uma ferrovia. Ele socava pólvora num buraco na rocha, quando ela explodiu.
+[barra] A barra, com mais de um metro, entrou pela bochecha, atravessou a frente do cérebro e saiu pelo topo do crânio.
+[vivo] E o mais impressionante, ele sobreviveu. Minutos depois, já estava consciente, conversando com os colegas.
+[mudanca] Segundo os relatos da época, os amigos notaram uma mudança. Gage, que antes era educado e responsável, teria ficado impulsivo e instável.
+[fama] O caso virou um dos mais famosos da neurociência, e ajudou a entender o papel da parte da frente do cérebro no nosso comportamento.
+[ressalva] Mas hoje, muitos historiadores acham que essa mudança foi exagerada. Ele voltou a trabalhar anos depois. Talvez o paciente mais famoso da neurociência seja também o mais mal compreendido.
